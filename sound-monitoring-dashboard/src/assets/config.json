@@ -1,0 +1,5 @@
+{
+  "MIDDLEWARE_PROTOCOL": "http",
+  "MIDDLEWARE_HOST": "localhost",
+  "MIDDLEWARE_PORT": "3000"
+}
